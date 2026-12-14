@@ -1,0 +1,6 @@
+{
+  "our_verdict": "REJECT",
+  "reasons": [
+    "nonce unknown, expired or already used (replay)"
+  ]
+}

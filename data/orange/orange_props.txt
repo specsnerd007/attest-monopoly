@@ -1,0 +1,7 @@
+ro.product.model=Pixel 7
+ro.build.fingerprint=google/panther/panther:17/CP3A.261005.002.A1/16269273:user/release-keys
+ro.build.version.security_patch=2026-10-05
+ro.boot.verifiedbootstate=orange
+ro.boot.flash.locked=0
+ro.boot.vbmeta.device_state=unlocked
+ro.boot.vbmeta.digest=62980a3e921e5e9534a5bde748a7a7615c2b0748dfe5237dfcaa16ba77e9d5b2

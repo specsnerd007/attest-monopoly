@@ -1,0 +1,18 @@
+# secrets, never commit
+*service-account*.json
+attest-demo-*.json
+secrets/
+
+# android build stuff
+.gradle/
+build/
+local.properties
+*.apk
+
+# python
+__pycache__/
+
+# big or third party files
+panther-install-*/
+*.zip
+*.zip.sig
